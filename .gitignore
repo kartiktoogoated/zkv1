@@ -1,0 +1,19 @@
+/target
+**/*.lock
+
+*.ptau
+*.zkey
+*.wasm
+*.r1cs
+*.sym
+*.wtns
+proof.json
+public.json
+pot*
+multiplier_*
+verification_key.json
+
+# Node / temporary
+node_modules/
+*.log
+.DS_Store
